@@ -1,5 +1,5 @@
 # Table Of Content
-1. [Intro](#Intro)
+1. [Introduction](#Introduction)
 2. [System Architecture](#System-Architecture)
 3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
 4. [Data Design](#Data-Design)
@@ -9,7 +9,7 @@
 
 *
 
-# Intro
+# Introduction
 The R-s Recipes Archive aims to transform the culinary experience by providing a comprehensive platform for home cooks to explore, discover, and share culinary delights from around the world.
 
 This Software Design Document (SDD) serves as a blueprint for the architectural framework and functional components that underpin the R-s Recipes Archive. It outlines the system's design patterns, data structures, user interface elements, and external dependencies, offering insights into how the software fulfills its mission of facilitating seamless culinary exploration.
